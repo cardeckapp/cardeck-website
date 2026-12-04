@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CarDeck pricing — founding offer and plans</title>
-<meta name="description" content="CarDeck pricing: a founding member offer for the first companies after launch, plus Crew, Pro and Fleet plans. 30-day free trial, no card required.">
+<meta name="description" content="CarDeck pricing: a founding member offer for the first companies after launch, plus the Crew plan and Pro (coming soon). 30-day free trial, no card required.">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#080E24">
 <link rel="canonical" href="https://cardeckapp.com/pricing.html">
@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="home.css?v=9">
+<link rel="stylesheet" href="home.css?v=12">
 </head>
 <body>
 
@@ -109,20 +109,16 @@
           <div class="price"><b><span data-p='crew.base'></span></b><span data-i="month">/month</span></div>
           <ul class="ticks"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i="sl1">+ <span data-p='crew.extra'></span>/month per extra driver</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i="crewall">Everything you need to run <span data-p='crew.range'></span> trucks</span></li></ul>
         </div>
-        <div class="plan">
-          <div class="tagrow"><span class="ptag dark" data-i="tpro">PRO</span><span class="size" data-i="d620"><span data-p='pro.range'></span> drivers</span></div>
+        <div class="plan soon-plan">
+          <div class="tagrow"><span class="ptag dark" data-i="tpro">PRO</span><span class="soon soon-lg" data-i="soon">Coming soon</span></div>
+          <span class="soon-range" data-i="d620"><span data-p='pro.range'></span> drivers</span>
           <div class="price"><b><span data-p='pro.driver'></span></b><span data-i="perdrv">per driver / month</span></div>
           <p class="nofee" data-i="nofee">No account fee — pay only per driver</p>
-          <ul class="ticks"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i="pl1">Unlimited dispatcher logins — free</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span class="with-badge"><span data-i="pl2">AI dispatch assistant</span><em class="soon" data-i="soon">Coming soon</em></span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i="proall">Everything in Crew, plus dispatcher tools</span></li></ul>
+          <ul class="ticks"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i="pl1">Unlimited dispatcher logins — free</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i="pl2">AI dispatch assistant</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i="proall">Everything in Crew, plus dispatcher tools</span></li></ul>
+          <a class="btn btn-light" href="index.html?plan=pro#contact" data-i="notify">Notify me</a>
         </div>
         <p class="grow" data-i="grow">Growing from Crew to Pro never costs more: <span data-p='grow.crewn'></span> drivers on Crew = <span data-p='grow.crew'></span>, <span data-p='grow.pron'></span> drivers on Pro = <span data-p='grow.pro'></span>.</p>
-        <div class="plan">
-          <div class="tagrow"><span class="ptag dark" data-i="tfleet">FLEET</span><span class="size" data-i="d21"><span data-p='fleet.min'></span>+ drivers</span></div>
-          <div class="price"><span class="from" data-i="from">From</span><b><span data-p='fleet.driver'></span></b><span data-i="perdrv">per driver / month</span></div>
-          <p class="nofee" data-i="volume">Volume pricing for 50+ trucks — contact us</p>
-          <ul class="ticks"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i="flp">Built around your fleet and your dispatch team</span></li></ul>
-          <a class="btn btn-light" href="index.html#contact" data-i="flbtn">Contact us for a quote</a>
-        </div>
+        <p class="bigco"><span data-i="bigco">Running 20+ trucks?</span> <a href="index.html?plan=big#contact" data-i="contactus">Contact us</a></p>
       </div>
     </div>
 
@@ -155,8 +151,8 @@
   </div>
 </footer>
 
-<script src="i18n.js?v=10"></script>
+<script src="i18n.js?v=11"></script>
 <script src="prices.js?v=1"></script>
-<script src="home.js?v=8"></script>
+<script src="home.js?v=9"></script>
 </body>
 </html>

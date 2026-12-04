@@ -123,6 +123,11 @@
 
   /* ---------- signup form: sends to the company inbox ---------- */
   var form = document.getElementById('contact');
+  /* "Notify me" (Pro) and "Running 20+ trucks?" links pre-pick the truck count */
+  (function(){
+    var m = /[?&]plan=(pro|big)/.exec(location.search), sel = form && form.elements && form.elements.trucks;
+    if (m && sel) sel.value = m[1] === 'pro' ? '6-20 trucks' : 'More than 20 trucks';
+  })();
   if (!form || form.tagName !== 'FORM') return;
   var ok = form.querySelector('.msg.ok'), err = form.querySelector('.msg.err'), send = form.querySelector('button[type=submit]');
   form.addEventListener('submit', function(e){
