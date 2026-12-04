@@ -5,10 +5,11 @@
   var MAIL = ['roy','cardeckapp.com'].join('@');
 
   /* ---------- founding offer settings ----------
+     spots / days: come from the CarDeck price list on the server (prices.js, plan "founding") – not typed here.
      launchDate: set to the real launch day ('2027-03-01') when the app goes live. Leave null before launch.
      spotsUrl:   address that returns the REAL number of founding members, e.g. {"taken": 12}.
                  If it is missing or fails after launch, the spots number is hidden (never guessed). */
-  var OFFER = { spots: 100, days: 90, launchDate: null, spotsUrl: null };
+  var OFFER = { spots: null, days: null, launchDate: null, spotsUrl: null };
 
   /* ---------- translations ---------- */
   var textEls = document.querySelectorAll('[data-i]');
@@ -22,6 +23,7 @@
   function apply(){
     textEls.forEach(function(el){ el.innerHTML = word(el.getAttribute('data-i'), el._en); });
     phEls.forEach(function(el){ el.setAttribute('placeholder', word(el.getAttribute('data-ph'), el._en)); });
+    if (window.CDPrices) window.CDPrices.fill(); /* put the prices back into the new words */
   }
 
   /* ---------- language menu (header) + language buttons (phone menu) ---------- */
@@ -81,18 +83,18 @@
   function hideSpots(){
     document.querySelectorAll('[data-spots-box],[data-spots-line]').forEach(function(el){ el.hidden = true; });
   }
-  (function counter(){
+  function ended(){
+    document.querySelectorAll('.offer-pre,.offer-live').forEach(function(el){ el.hidden = true; });
+    document.querySelectorAll('.offer-ended').forEach(function(el){ el.hidden = false; });
+    document.querySelectorAll('.plan.fd').forEach(function(el){ el.classList.add('ended'); });
+  }
+  function counter(){
     if (!OFFER.launchDate){ showSpots(OFFER.spots); return; } /* before launch nobody can subscribe yet: all 100 are open */
     var start = new Date(OFFER.launchDate + 'T00:00:00');
     var daysLeft = Math.max(0, OFFER.days - Math.floor((Date.now() - start.getTime()) / 86400000));
     document.querySelectorAll('.offer-pre').forEach(function(el){ el.hidden = true; });
     document.querySelectorAll('.offer-live').forEach(function(el){ el.hidden = false; });
     document.querySelectorAll('[data-days]').forEach(function(el){ el.textContent = daysLeft; });
-    function ended(){
-      document.querySelectorAll('.offer-live').forEach(function(el){ el.hidden = true; });
-      document.querySelectorAll('.offer-ended').forEach(function(el){ el.hidden = false; });
-      document.querySelectorAll('.plan.fd').forEach(function(el){ el.classList.add('ended'); });
-    }
     if (daysLeft <= 0) return ended();
     if (!OFFER.spotsUrl) return hideSpots();
     fetch(OFFER.spotsUrl, { cache: 'no-store' }).then(function(r){ return r.json(); }).then(function(d){
@@ -102,7 +104,14 @@
       if (left === 0) return ended();
       showSpots(left);
     }).catch(hideSpots);
-  })();
+  }
+  /* spots and days come with the price list; no founding plan in the list = the offer is over */
+  if (window.CDPrices) window.CDPrices.ready(function(p){
+    if (!p.founding || p.founding.spots == null || p.founding.days == null) return ended();
+    OFFER.spots = p.founding.spots; OFFER.days = p.founding.days;
+    counter();
+  }, hideSpots);
+  else hideSpots();
 
   /* ---------- FAQ: open the answer the link points to ---------- */
   function openHash(){
