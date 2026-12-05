@@ -28,6 +28,7 @@
   label{display:block;font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.4px;text-transform:uppercase;margin:6px 0 8px}
   input{width:100%;font-size:18px;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);outline:none;font-family:inherit}
   input:focus{border-color:var(--blue)}
+  input::placeholder{color:#9AA3AF;opacity:1}
   .pad{position:relative;background:#fff;border:1.5px solid var(--line);border-radius:18px;touch-action:none;overflow:hidden}
   canvas{display:block;width:100%;height:auto;touch-action:none}
   .hint{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#A0A8B4;font-size:20px;font-weight:700;pointer-events:none}
@@ -119,8 +120,8 @@
       : ('No damages noted at ' + d.phase + '.') }));
 
     app.appendChild(el('label', { text: d.require_name ? 'Your full name (required)' : 'Your name' }));
-    var name = el('input', { type: 'text', autocomplete: 'name', autocapitalize: 'words', placeholder: 'Full name' });
-    name.value = d.contact || '';
+    // Starts EMPTY with a grey "Customer name" (Roy, 2026-12-05): never the stop contact or a company name.
+    var name = el('input', { type: 'text', autocomplete: 'name', autocapitalize: 'words', placeholder: 'Customer name' });
     app.appendChild(name);
 
     app.appendChild(el('label', { text: 'Signature' }));
