@@ -52,7 +52,7 @@ lbname:"Tu nombre", phname:"Nombre completo", lbco:"Nombre de la compañía", ph
 lbtrucks:"¿Cuántos camiones?", o1:"Solo yo (1 camión)", o2:"2–5 camiones", o3:"6–20 camiones", o4:"Más de 20 camiones",
 lbcontact:"Teléfono o email", phcontact:"Para poder contactarte",
 fmbtn:"Apartar mi lugar", fmok:"¡Gracias! Recibimos tu solicitud y te contactaremos pronto.",
-fmerr:"Algo salió mal. Inténtalo de nuevo o escribe a roy@cardeckapp.com.", fmreq:"Por favor llena todos los campos.",
+fmerr:"Algo salió mal. Inténtalo de nuevo o escribe a support@cardeckapp.com.", fmreq:"Por favor llena todos los campos.",
 fmnote:"Sin tarjeta. Solo <span data-p='founding.spots'></span> lugares de fundador.",
 ft:"CarDeck es un producto de StarCarriers Logistics LLC · Punta Gorda, Florida", rights:"Todos los derechos reservados.",
 priv:"Política de privacidad", terms:"Términos de servicio",

@@ -2,7 +2,8 @@
 (function(){
   var T = window.CD_I18N || {};
   var LANG = 'en';
-  var MAIL = ['roy','cardeckapp.com'].join('@');
+  var MAIL = ['roy','cardeckapp.com'].join('@'); // contact form delivery (FormSubmit is activated for this address)
+  var SUPPORT = ['support','cardeckapp.com'].join('@'); // shown on the site (alias of roy@, 2026-12-05)
 
   /* ---------- founding offer settings ----------
      spots / days: come from the CarDeck price list on the server (prices.js, plan "founding") – not typed here.
@@ -73,7 +74,7 @@
   });
 
   /* ---------- footer email (kept out of the page code to slow down spam bots) ---------- */
-  document.querySelectorAll('a.mail').forEach(function(a){ a.href = 'mailto:' + MAIL; a.textContent = MAIL; });
+  document.querySelectorAll('a.mail').forEach(function(a){ a.href = 'mailto:' + SUPPORT; a.textContent = SUPPORT; });
 
   /* ---------- founding counter: only ever shows real numbers ---------- */
   function showSpots(left){
