@@ -359,3 +359,7 @@ html.prices-on [data-soon]{display:none!important}
 .plan.fd.soon-card{max-width:600px;margin:0 auto;text-align:center;align-items:center}
 .soon-card h2{margin:0;font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:clamp(30px,6vw,40px);line-height:1.1}
 .soon-card p{margin:0;color:#AEB8D6;font-size:17px;line-height:1.5}
+
+/* Hero: plain blue line above the headline (Dec 5) */
+.hero-eyebrow{margin:0 0 -6px;font-size:15px;font-weight:600;letter-spacing:.02em;color:#9DB0FF}
+@media (max-width:640px){.hero-eyebrow{font-size:14px;margin-bottom:-4px}}
