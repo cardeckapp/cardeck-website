@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="home.css?v=13">
+<link rel="stylesheet" href="home.css?v=14">
 </head>
 <body>
 
@@ -80,7 +80,13 @@
 
 <section class="pad-s sec-soft">
   <div class="wrap">
-    <div class="pgrid">
+    <div class="soon-card plan fd" data-soon>
+      <span class="ptag" data-i="fmtag">FOUNDING MEMBER</span>
+      <h2 data-i="psoonh">Pricing coming soon</h2>
+      <p data-i="psoonp2">Plans and prices will be posted before launch. Claim a founding spot now to get the founding price, locked for life.</p>
+      <a class="btn btn-primary" href="index.html#contact" data-i="navcta">Claim a founding spot</a>
+    </div>
+    <div class="pgrid" data-price>
       <div class="plan fd" id="founding">
         <div class="tagrow"><span class="ptag" data-i="fmtag">FOUNDING MEMBER</span><span class="save" data-i="save25">Save up to <span data-p='save.month'></span>/mo</span></div>
         <div class="offer" data-offer>
@@ -120,7 +126,7 @@
       </div>
     </div>
 
-    <div class="math">
+    <div class="math" data-price>
       <span class="eyebrow" data-i="meb">Do the math · Owner + <span data-p='math.n'></span> drivers</span>
       <div class="mgrid two-col">
         <div><span data-i="msmall">Crew</span><b><span data-p='math.crew'></span><span data-i="mo">/mo</span></b><small><span data-p='math.crewcalc'></span></small></div>
@@ -131,7 +137,7 @@
 
     <div class="pfoot">
       <a class="promise" href="faq.html#prices"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span data-i="promise">Our price promise</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
-      <div class="cheaper"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20"/></svg><p data-i="cheaper"><strong>Save by subscribing here.</strong> Plans cost less on cardeckapp.com than inside the app, where Apple and Google add their fee.</p></div>
+      <div class="cheaper" data-price><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20"/></svg><p data-i="cheaper"><strong>Save by subscribing here.</strong> Plans cost less on cardeckapp.com than inside the app, where Apple and Google add their fee.</p></div>
     </div>
   </div>
 </section>
@@ -149,8 +155,8 @@
   </div>
 </footer>
 
-<script src="i18n.js?v=13"></script>
-<script src="prices.js?v=1"></script>
+<script src="i18n.js?v=14"></script>
+<script src="prices.js?v=2"></script>
 <script src="home.js?v=9"></script>
 </body>
 </html>

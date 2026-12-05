@@ -149,3 +149,7 @@ html{scroll-padding-top:80px}
 /* Prices come from the CarDeck price list (prices.js): a soft bar while loading, a note if it can't load. */
 [data-p]:empty,[data-spots]:empty{display:inline-block;min-width:2.4em;height:.75em;border-radius:6px;background:currentColor;opacity:.15;vertical-align:baseline}
 .price-err{max-width:640px;margin:16px auto;padding:12px 16px;border-radius:12px;background:#FFF4E5;color:#7A4B00;font-weight:600;text-align:center;font-size:15px;line-height:1.4}
+
+/* Prices switch (prices.js SHOW_PRICES): hidden = "Pricing coming soon" shows instead (Roy, 2026-12-05) */
+html:not(.prices-on) [data-price]{display:none!important}
+html.prices-on [data-soon]{display:none!important}

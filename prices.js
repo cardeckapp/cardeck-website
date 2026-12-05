@@ -3,6 +3,9 @@
    No price is typed on the website: each one is an empty <span data-p="..."></span> that this file fills.
    While the list loads, the spans show a soft grey bar. If it can't load, they show "—" and a short note asks to
    refresh the page. A guessed or old price is never shown. */
+/* ONE switch: false = every price is hidden and "Pricing coming soon" shows (same as the app's FEATURES.plansPricing). */
+var SHOW_PRICES = false;
+if (SHOW_PRICES) document.documentElement.classList.add('prices-on');
 (function(){
   var URL = 'https://dpogvcifovbjvcnvoftf.supabase.co';
   var KEY = 'sb_publishable_3zCfOx5T9G4y-8xt1nRiqQ_4Gp1nmVF'; /* public key (same one the sign and photos pages use) */
@@ -74,6 +77,7 @@
 
   function lang(){ return (document.documentElement.lang || 'en').slice(0, 2); }
   function note(){
+    if (!SHOW_PRICES) return; /* prices hidden: no "couldn't load" note */
     var T = window.CD_I18N || {}, d = T[lang()];
     var el = document.querySelector('.price-err');
     if (!el){

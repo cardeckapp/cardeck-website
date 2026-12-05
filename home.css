@@ -352,3 +352,10 @@ body.menu-open{overflow:hidden}
 .price b span,.mgrid b span[data-p],.tprice b span{font-size:inherit;color:inherit;font-weight:inherit}
 .plan.fd .price b span:not(.old){color:inherit}
 .menu-langs{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+/* Prices switch (prices.js SHOW_PRICES): hidden = "Pricing coming soon" shows instead (Roy, 2026-12-05) */
+html:not(.prices-on) [data-price]{display:none!important}
+html.prices-on [data-soon]{display:none!important}
+.plan.fd.soon-card{max-width:600px;margin:0 auto;text-align:center;align-items:center}
+.soon-card h2{margin:0;font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:clamp(30px,6vw,40px);line-height:1.1}
+.soon-card p{margin:0;color:#AEB8D6;font-size:17px;line-height:1.5}
